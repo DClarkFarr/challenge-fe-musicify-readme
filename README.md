@@ -15,8 +15,6 @@ Run `npm install` and then `npm run dev` run this project locally at `http://loc
 
 The primary purpose of this assignment is to assess your ability to cleanly compose reuseable components and use state management.
 
-The secondary purpose of this assignment is to provide a codebase from which to build on your next live-coding interview. We'll ask you to add additional functionality to your take-home submission. (Psssst... this is a hint that the better your code is, the more advantage you'll have in the next interview.)
-
 #### Rules
 
 There are no rules. You may accomplish this however you deem fit.
